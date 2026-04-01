@@ -1,7 +1,6 @@
 loguru>=0.7.2
 streamlit>=1.32.0
 
-# 实盘依赖（可选）：
+# Optional live-trading deps:
 # ccxt>=4.4.0
 # ccxtpro>=1.0.0
-
